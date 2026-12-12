@@ -102,12 +102,12 @@ The public configuration is sanitized from the working installation; it has not 
 
 ### Energy monitoring and sensors
 
-![Energy monitoring and sensors](sensors.webp.png)
+![Energy monitoring and sensors](sensors.png)
 
 ### Device configuration
 
-![Device configuration](configuration.webp.png)
+![Device configuration](configuration.png)
 
 ### Extended diagnostics
 
-![Extended diagnostics](diagnostics.webp.png)
+![Extended diagnostics](diagnostics.png)
