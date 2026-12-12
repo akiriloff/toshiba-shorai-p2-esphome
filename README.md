@@ -98,16 +98,16 @@ The public configuration is sanitized from the working installation; it has not 
 
 ### Climate controls
 
-![Climate controls](controls.webp)
+![Climate controls](controls.webp.png)
 
 ### Energy monitoring and sensors
 
-![Energy monitoring and sensors](sensors.webp)
+![Energy monitoring and sensors](sensors.webp.png)
 
 ### Device configuration
 
-![Device configuration](configuration.webp)
+![Device configuration](configuration.webp.png)
 
 ### Extended diagnostics
 
-![Extended diagnostics](diagnostics.webp)
+![Extended diagnostics](diagnostics.webp.png)
